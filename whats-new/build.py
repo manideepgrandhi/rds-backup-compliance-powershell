@@ -205,7 +205,7 @@ def build(repo_root: Path) -> None:
   <title>{html.escape(title)}</title>
   <link rel="stylesheet" href="./style.css" />
   <!-- shared header/footer: manideepgrandhi.github.io/assets/ --><link rel="stylesheet" href="/assets/mg-shared.css"><link rel="stylesheet" href="/assets/mg-search.css">
-</head>
+<meta property="og:type" content="website"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="Release history and downloads."><meta property="og:url" content="https://manideepgrandhi.github.io/rds-backup-compliance-powershell/"><meta property="og:image" content="https://manideepgrandhi.github.io/assets/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="https://manideepgrandhi.github.io/favicon.svg" type="image/svg+xml"></head>
 <body>
   <div class="wrap">
     <header class="site-header">
